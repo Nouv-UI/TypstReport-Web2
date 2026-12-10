@@ -1,0 +1,17 @@
+#let metadata = (
+  report-title: "Laporan Tugas Akhir",
+  course: "Praktikum Desain Perangkat Lunak",
+  meeting: "Tugas Akhir",
+  topic: "Perancangan UI/UX Aplikasi Takeran",
+  student: "Kelompok 6",
+  student-id: "Anggota dan NIM pada bagian pendahuluan",
+  class: "Kelompok 6",
+  lecturer: "Divi Galih Prasetyo Putri, S.Kom., M.Kom., Ph.D.",
+  program: "Program Studi D-IV Teknologi Rekayasa Perangkat Lunak",
+  department: "Departemen Teknik Elektro dan Informatika",
+  faculty: "Sekolah Vokasi",
+  university: "Universitas Gadjah Mada",
+  city: "Yogyakarta",
+  year: "2026",
+  logo: image("assets/logo-ugm.png", width: 5.5cm),
+)

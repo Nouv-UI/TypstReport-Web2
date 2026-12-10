@@ -2,7 +2,7 @@
   report-title: "Laporan Praktikum",
   course: "Praktikum Pemrograman Web 2",
   meeting: "Pertemuan 12",
-  topic: "seo & galery",
+  topic: "Rest Api dan Rate Limiting",
   student: "Muhammad Naufal Fitriarto",
   student-id: "25/567748/SV/27252",
   class: "PL3B2 TRPL 2026",

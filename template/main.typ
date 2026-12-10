@@ -21,7 +21,6 @@
 )
 
 #let report-table(..args) = table(
-  width: 100%,
   inset: 6pt,
   align: left,
   stroke: 0.5pt,
