@@ -1,5 +1,13 @@
-#import "../../template/main.typ": make-report, report-figure, report-table, isi
+#import "../../template/main.typ": make-report, report-figure as base-report-figure, report-table as base-report-table, isi
 #import "metadata.typ": metadata
+
+#let report-figure(body, caption: none, placement: auto) = pad(left: 2cm, right: 0pt)[
+  #base-report-figure(body, caption: caption, placement: placement)
+]
+
+#let report-table(..args) = pad(left: 2cm, right: 0pt)[
+  #base-report-table(..args)
+]
 
 #show: doc => make-report(metadata, doc)
 
@@ -11,10 +19,10 @@
   #report-table(
     columns: (2.5fr, 2fr),
     [Nama], [NIM],
-    [Atalariq Barra Hadinugraha], [Belum dicantumkan pada dokumen sumber.],
+    [Atalariq Barra Hadinugraha], [25/557554/SV/26192],
     [Achwan Anwar Hakim], [25/555725/SV/25839],
     [Muhammad Naufal Fitriarto], [25/567748/SV/27252],
-    [Akhtar Arami Muhammad Aji], [Belum dicantumkan pada dokumen sumber.],
+    [Akhtar Arami Muhammad Aji], [25/563832/SV/26770],
   )
 ]
 
